@@ -1,1 +1,0 @@
-Hier ist die Sammlung aller erstellten Modelle für das Projekt.
