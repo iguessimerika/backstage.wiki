@@ -35,7 +35,7 @@ tbd
 
 
 ## 03.3 - Veranstalter-Dashboard (WIP)
-tbd
+<img width="1024" height="951" alt="Image" src="https://github.com/user-attachments/assets/f0910125-df25-4a60-ad22-6dfacc0ff968" />
 
 
 # 04 - Veranstaltungen
