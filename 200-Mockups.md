@@ -44,7 +44,7 @@ tbd
 <img width="1328" height="1154" alt="11 · Veranstaltungen erstellen" src="https://github.com/user-attachments/assets/3a72e0e4-aaa7-4e47-8d85-7763e615f6de" />
 
 ## 04.2 - Veranstaltungsansicht (WIP)
-tbd
+<img width="1024" height="890" alt="image" src="https://github.com/user-attachments/assets/b94f7052-b404-45ad-a8ed-73a3447bcbd5" />
 
 
 # 05 - Entdecken
