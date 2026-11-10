@@ -30,8 +30,9 @@ tbd
 ## 03.1 - Veranstalterprofil erstellen
 <img width="1328" height="1233" alt="04 · Veranstalterprofil erstellen" src="https://github.com/user-attachments/assets/06f2d29d-c457-4059-b067-ec8f9f09df02" />
 
-## 03.2 - Öffentliches Veranstalterprofil (WIP)
-tbd
+## 03.2 - Veranstalterprofil (WIP)
+<img width="1122" height="891" alt="image" src="https://github.com/user-attachments/assets/1c885fca-0978-4544-97e9-965e0fb612ea" />
+
 
 
 ## 03.3 - Veranstalter-Dashboard (WIP)
